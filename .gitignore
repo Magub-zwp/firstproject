@@ -1,0 +1,18 @@
+# IDEs and Editors
+/.idea/
+/.vscode/
+*.swp
+*.swo
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Logs
+*.log
+error_log
+
+# Uploads / Cache (If applicable in the future)
+# /uploads/
+# /cache/
