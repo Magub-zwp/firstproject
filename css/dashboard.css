@@ -1,0 +1,102 @@
+/* ======== MaGub Dashboard CSS ======== */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #ececee;
+  background-color: #1f2029;
+  background-image: url('https://s3-us-west-2.amazonaws.com/s.cdpn.io/1462889/pat-back.svg');
+  background-position: center;
+  background-repeat: repeat;
+  background-size: 4%;
+  min-height: 100vh;
+}
+
+/* Fix spacing from fixed navbar */
+.container-fluid.pt-5.mt-3 {
+    padding-top: 5rem !important;
+}
+
+/* Cards */
+.card {
+  border-radius: 12px !important;
+  transition: transform .15s ease, box-shadow .15s ease;
+  background-color: rgba(42, 43, 56, 0.8) !important;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  color: #ececee;
+}
+.card-header {
+  background-color: transparent !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+.project-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0,0,0,.3) !important;
+}
+
+/* Progress bar smooth */
+.progress-bar.transition { transition: width .6s ease; }
+
+/* Badges */
+.badge { font-weight: 500; letter-spacing: .02em; }
+
+/* Tables */
+.table { color: #ececee !important; border-color: rgba(255,255,255,0.1); }
+.table th { font-weight: 600; font-size: .85rem; letter-spacing: .03em; border-bottom-color: rgba(255,255,255,0.1); }
+.table td { vertical-align: middle; border-bottom-color: rgba(255,255,255,0.1); }
+.table-light, .table thead th { background-color: rgba(255,255,255,0.05) !important; color: #ffeba7 !important; border-color: rgba(255,255,255,0.1) !important; }
+
+/* Alert */
+.alert { border-radius: 10px; border: none; }
+
+/* Buttons */
+.btn { border-radius: 8px; font-weight: 500; }
+.btn-sm { border-radius: 6px; }
+.btn-primary { background-color: #ffeba7; color: #102770; border-color: #ffeba7; }
+.btn-primary:hover { background-color: #e6d396; color: #102770; border-color: #e6d396; }
+.btn-outline-primary { color: #ffeba7; border-color: #ffeba7; }
+.btn-outline-primary:hover { background-color: #ffeba7; color: #102770; }
+
+/* Forms */
+.form-control, .form-select { 
+  border-radius: 8px; 
+  border-color: rgba(255, 255, 255, 0.1); 
+  background-color: rgba(0,0,0,0.2) !important;
+  color: #ececee !important;
+}
+.form-control:focus, .form-select:focus {
+  border-color: #ffeba7;
+  box-shadow: 0 0 0 .2rem rgba(255, 235, 167, .15);
+}
+.form-control::placeholder {
+    color: #666;
+}
+
+/* Sidebar left border for overdue */
+.border-start.border-danger.border-3 { border-left-width: 4px !important; }
+
+/* Chart containers */
+canvas { max-height: 200px; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #1f2029; }
+::-webkit-scrollbar-thumb { background: #353746; border-radius: 3px; }
+
+/* Print styles */
+@media print {
+  .navbar, .no-print { display: none !important; }
+  body { padding: 0 !important; background: white; color: black; }
+  .card { background-color: white !important; border: 1px solid #ccc !important; color: black; }
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .container-fluid { padding-left: 1rem !important; padding-right: 1rem !important; }
+}
+
+/* Text & Headings */
+h1, h2, h3, h4, h5, h6 { color: #ffeba7; }
+.text-muted { color: #9e9ea7 !important; }
+.nav-link:hover { color: #ffeba7 !important; }
