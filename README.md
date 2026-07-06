@@ -42,6 +42,6 @@ A modern, responsive, and secure project management system built with PHP and My
    ```
 6. Open your browser and navigate to `http://localhost/firstproject`.
 
-### 🔑 Default Admin Account
-- **Username:** `admin`
-- **Password:** `admin1234`
+### 🔑 Default Test Account
+- **Username:** `test`
+- **Password:** `1234`
